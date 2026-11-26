@@ -1,0 +1,1 @@
+export type Segment = "A" | "B";
